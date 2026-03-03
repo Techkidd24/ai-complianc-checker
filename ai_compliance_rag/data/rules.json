@@ -1,0 +1,184 @@
+[
+  {
+    "rule_id": "IND-IRDAI-001",
+    "requirement": "These regulations shall come into force on the date of their publication in the Official Gazette and shall apply to all contracts of insurance effected thereafter, except regulation 4(1) which shall come into force on 1st October, 2002.",
+    "severity": "High",
+    "effective_date": "2024-05-01",
+    "citation": {
+      "source_name": "regulation.pdf",
+      "page": 1,
+      "quote": "They shall come into force on the date oflhcir publicauon in the Ollicial G.velle ,111d shall Jppl, to all contracts of insurance effected thereafter. except regul,111011 4( I)\\ h1ch shall come 111Lo force on I'' October. 2002."
+    },
+    "check": {
+      "type": "llm_grounded"
+    }
+  },
+  {
+    "rule_id": "IND-XXX-001",
+    "requirement": "A proposal form must be filled in by the proposer for insurance, furnishing all material information required by the insurer in respect of a risk, in order to enable the insurer to decide whether to accept or decline to undertake the risk and, in the event of acceptance, to determine the rates, terms, and conditions of a cover to be granted.",
+    "severity": "High",
+    "effective_date": "2024-05-01",
+    "citation": {
+      "source_name": "regulation.pdf",
+      "page": 1,
+      "quote": "\"Proposal fonn .. means a fon11 to be Ii lied in by the proposer for insurance. fix fi.11111shi ng all ma ten.ti mfomiallon required by the msurcr in respect of a nsJ.... 111 order lo enable the 1nsurcr10 decide\" hethcr to accept or decline. to undertake the risk. and 1111hc e, c111 or .icccptance or the nsk. to determine the rates. tem1s and cond1t1ons of a cm er 10 be gra111cd."
+    },
+    "check": {
+      "type": "llm_grounded"
+    }
+  },
+  {
+    "rule_id": "IND-003-001",
+    "requirement": "A prospectus of any insurance product shall clearly state the scope of benefits, the extent of insurance cover and explicitly explain the warranties, exceptions and conditions of the insurance cover, and, in case of life insurance, whether the product is participating (with-profits) or non-participating (without-profits).",
+    "severity": "High",
+    "effective_date": "2024-05-01",
+    "citation": {
+      "source_name": "regulation.pdf",
+      "page": 2,
+      "quote": "a prospectus of any insurance productshal I clearly state the scope o fbenefits, the extent of insurance cover and in an explicit manner explain the warranties, exceptions and conditions of the insurancecover and, in case oflife insurance, whether the product is participating (with-profits) or non-parti~ipating (without-profits)."
+    },
+    "check": {
+      "type": "llm_grounded"
+    }
+  },
+  {
+    "rule_id": "IND-XXX-001",
+    "requirement": "The insurer, agent, or insurance intermediary must advise the insurance prospect dispassionately.",
+    "severity": "High",
+    "effective_date": "2024-05-01",
+    "citation": {
+      "source_name": "regulation.pdf",
+      "page": 2,
+      "quote": "such a person must advise the prospect dispassionately."
+    },
+    "check": {
+      "type": "llm_grounded"
+    }
+  },
+  {
+    "rule_id": "IND-029-001",
+    "requirement": "Forms and documents used in the grant of cover may be made available in languages recognised under the Constitution of India, depending upon the circumstances.",
+    "severity": "High",
+    "effective_date": "2024-05-01",
+    "citation": {
+      "source_name": "regulation.pdf",
+      "page": 3,
+      "quote": "Forms and documents used in the grant of cover may, depending upon the circumstances of each case, be made available in languages recognised under the Constitution of India."
+    },
+    "check": {
+      "type": "llm_grounded"
+    }
+  },
+  {
+    "rule_id": "IND-XXX-001",
+    "requirement": "A life insurance policy shall clearly state the name of the plan governing the policy and its terms and conditions.",
+    "severity": "High",
+    "effective_date": "2024-05-01",
+    "citation": {
+      "source_name": "regulation.pdf",
+      "page": 3,
+      "quote": "A life insurance policy shall clearly state: (a) the name of the plan governing the policy, its terms and conditions;"
+    },
+    "check": {
+      "type": "llm_grounded"
+    }
+  },
+  {
+    "rule_id": "IND-064-001",
+    "requirement": "The policy document must state the contingencies excluded from the scope of the cover, both in respect of the main policy and any riders.",
+    "severity": "High",
+    "effective_date": "2024-05-01",
+    "citation": {
+      "source_name": "regulation.pdf",
+      "page": 4,
+      "quote": "contingencies excluded from the scope of the cover, both in respect of the main policy and the rider&;"
+    },
+    "check": {
+      "type": "llm_grounded"
+    }
+  },
+  {
+    "rule_id": "IND-004-001",
+    "requirement": "The insurer must ensure that the age is admitted as far as possible before issuance of the policy document.",
+    "severity": "High",
+    "effective_date": "2024-05-01",
+    "citation": {
+      "source_name": "regulation.pdf",
+      "page": 4,
+      "quote": "the insurer shall ensure that the age is admitted as far as possible before issuance of the policy document."
+    },
+    "check": {
+      "type": "llm_grounded"
+    }
+  },
+  {
+    "rule_id": "IND-988-001",
+    "requirement": "The insurer shall inform and keep informed periodically the insured on the requirements to be fulfilled for lodging a claim and the procedures to be followed to enable the insurer to settle a claim early.",
+    "severity": "High",
+    "effective_date": "2024-05-01",
+    "citation": {
+      "source_name": "regulation.pdf",
+      "page": 5,
+      "quote": "ryinsurcrshall infom1anrl keep inf01me<l periodically the insured on the reqwrernents to be fulfilled by 1.,,.. m mxl regarding lodgmg of a claim arising in terms of the pohcy and the procedures to be followed by him n: :>le the insurer to settle a claim early."
+    },
+    "check": {
+      "type": "llm_grounded"
+    }
+  },
+  {
+    "rule_id": "IND-XXX-001",
+    "requirement": "The insurance company must initiate and complete an investigation at the earliest, and in any case not later than 6 months from the time of lodging the claim, when in the opinion of the insurance company the circumstances of a claim warrant an investigation.",
+    "severity": "High",
+    "effective_date": "2024-05-01",
+    "citation": {
+      "source_name": "regulation.pdf",
+      "page": 5,
+      "quote": "Where in the opinion of the insurance company the circumstances of a claim ,., m .. mt an investigation, Jt shall initiate and complete such investigation al th<.. earliest, in any case not later thun 6 months from the lime oflo<lging the claim."
+    },
+    "check": {
+      "type": "llm_grounded"
+    }
+  },
+  {
+    "rule_id": "IND-XXX-001",
+    "requirement": "The insured or claimant must give notice to the insurer of any loss arising under the contract of insurance at the earliest or within such extended time as may be allowed by the insurer.",
+    "severity": "High",
+    "effective_date": "2024-05-01",
+    "citation": {
+      "source_name": "regulation.pdf",
+      "page": 6,
+      "quote": "An insured or the claimant shall give notice to the insurer of any loss arising under contract of insurance at U1e earliest or within such extended time as may be allowed by the insurer."
+    },
+    "check": {
+      "type": "llm_grounded"
+    }
+  },
+  {
+    "rule_id": "IND-XXX-001",
+    "requirement": "The insurer may request an additional report on specific issues within 15 days of receiving the original survey report, but this facility shall not be resorted to more than once per claim.",
+    "severity": "High",
+    "effective_date": "2024-05-01",
+    "citation": {
+      "source_name": "regulation.pdf",
+      "page": 6,
+      "quote": "Such a request may be made by the insurer within 15 days of the receipt of the original survey report. Provided that the facility of caJling for an additional repon by the insurer shall not be resorted to more than once in thecaseofaclaim."
+    },
+    "check": {
+      "type": "llm_grounded"
+    }
+  },
+  {
+    "rule_id": "IND-265-001",
+    "requirement": "Disclose all 'material information' regarding a proposal or policy. This requirement applies to both the insurer and the insured.",
+    "severity": "High",
+    "effective_date": "2024-05-01",
+    "citation": {
+      "source_name": "regulation.pdf",
+      "page": 7,
+      "quote": "The requirements of disclosure of \"material information\" regarding a proposal or policy apply, under these regulations, both to the insurer and the insured."
+    },
+    "check": {
+      "type": "llm_grounded"
+    }
+  }
+]

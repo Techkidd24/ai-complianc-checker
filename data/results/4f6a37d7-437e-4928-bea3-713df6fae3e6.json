@@ -1,0 +1,559 @@
+{
+  "run_id": "4f6a37d7-437e-4928-bea3-713df6fae3e6",
+  "timestamp": 1772520170.2008257,
+  "summary": {
+    "Pass": 5,
+    "Fail": 2,
+    "NeedsReview": 6,
+    "total": 13
+  },
+  "results": [
+    {
+      "rule_id": "IND-IRDAI-001",
+      "rule_version_key": "2024-05-01",
+      "status": "NeedsReview",
+      "explanation": "There is no evidence in the provided regulation chunks regarding the initial effective date of the regulations or the specific commencement date for regulation 4(1). Without this, it is ambiguous whether the plan complies with the requirement that the regulations apply from their date of publication in the Official Gazette (except regulation 4(1)).",
+      "severity": "High",
+      "effective_date": "2024-05-01",
+      "evidence_pointer": {
+        "plan": [
+          {
+            "source_name": "plan.pdf",
+            "page": 17,
+            "section": null,
+            "chunk_id": "a784e76facaf7bdd",
+            "chunk_index": 0
+          },
+          {
+            "source_name": "plan.pdf",
+            "page": 10,
+            "section": null,
+            "chunk_id": "b608c3bf55c54990",
+            "chunk_index": 0
+          }
+        ],
+        "regulation": [
+          {
+            "source_name": "regulation.pdf",
+            "page": 4,
+            "section": null,
+            "chunk_id": "64e2140a949ce65e",
+            "chunk_index": 0
+          },
+          {
+            "source_name": "regulation.pdf",
+            "page": 7,
+            "section": null,
+            "chunk_id": "b2653fb116fc1ba8",
+            "chunk_index": 0
+          }
+        ]
+      }
+    },
+    {
+      "rule_id": "IND-XXX-001",
+      "rule_version_key": "2024-05-01",
+      "status": "Pass",
+      "explanation": "The plan documentation explicitly states that the insurance contract is based on the information furnished in a Proposal form and declaration signed by the proposer, which is required for underwriting and deciding acceptance, rates, terms, and conditions. This aligns with the regulation, which mandates the use of a written proposal form for insurance, except for marine insurance, for the insurer to make a decision regarding taking on the risk. Therefore, the requirement of rule IND-XXX-001 is satisfied.",
+      "severity": "High",
+      "effective_date": "2024-05-01",
+      "evidence_pointer": {
+        "plan": [
+          {
+            "source_name": "plan.pdf",
+            "page": 17,
+            "section": null,
+            "chunk_id": "a784e76facaf7bdd",
+            "chunk_index": 0
+          },
+          {
+            "source_name": "plan.pdf",
+            "page": 1,
+            "section": null,
+            "chunk_id": "97cb0fe01acfa681",
+            "chunk_index": 1
+          }
+        ],
+        "regulation": [
+          {
+            "source_name": "regulation.pdf",
+            "page": 3,
+            "section": null,
+            "chunk_id": "a29c997bb60368e1",
+            "chunk_index": 0
+          },
+          {
+            "source_name": "regulation.pdf",
+            "page": 2,
+            "section": null,
+            "chunk_id": "eca4eb819bdb1105",
+            "chunk_index": 1
+          }
+        ]
+      }
+    },
+    {
+      "rule_id": "IND-003-001",
+      "rule_version_key": "2024-05-01",
+      "status": "Fail",
+      "explanation": "The prospectus documents do state the scope of benefits, exceptions, and conditions of insurance cover, as seen in the policy documents [PLAN C3], [PLAN C4], and [PLAN C5]. However, the prospectus does not clearly or explicitly use a section labeled 'warranties,' nor does it contain explicit, easily identifiable sections that summarize 'warranties, exceptions and conditions' together, as required by IND-003-001 and detailed in [REG R1]. Furthermore, for group health insurance, there is no mention of 'participating' or 'non-participating' since this is not life insurance, but all other explicit requirements for insurance products are not sufficiently met in the provided plan evidence.",
+      "severity": "High",
+      "effective_date": "2024-05-01",
+      "evidence_pointer": {
+        "plan": [
+          {
+            "source_name": "plan.pdf",
+            "page": 17,
+            "section": null,
+            "chunk_id": "a784e76facaf7bdd",
+            "chunk_index": 0
+          },
+          {
+            "source_name": "plan.pdf",
+            "page": 15,
+            "section": null,
+            "chunk_id": "650cf1faba6e0023",
+            "chunk_index": 0
+          }
+        ],
+        "regulation": [
+          {
+            "source_name": "regulation.pdf",
+            "page": 2,
+            "section": null,
+            "chunk_id": "3decfd14554ce171",
+            "chunk_index": 0
+          },
+          {
+            "source_name": "regulation.pdf",
+            "page": 2,
+            "section": null,
+            "chunk_id": "eca4eb819bdb1105",
+            "chunk_index": 1
+          }
+        ]
+      }
+    },
+    {
+      "rule_id": "IND-XXX-001",
+      "rule_version_key": "2024-05-01",
+      "status": "Pass",
+      "explanation": "There is direct regulatory evidence that specifies the insurer, agent, or insurance intermediary must advise the prospect dispassionately [REG R1]. No evidence indicates a failure to comply with this requirement, and there is no ambiguity in the cited regulations regarding this duty.",
+      "severity": "High",
+      "effective_date": "2024-05-01",
+      "evidence_pointer": {
+        "plan": [
+          {
+            "source_name": "plan.pdf",
+            "page": 5,
+            "section": null,
+            "chunk_id": "c5885c7dc3110307",
+            "chunk_index": 1
+          },
+          {
+            "source_name": "plan.pdf",
+            "page": 13,
+            "section": null,
+            "chunk_id": "0e63e49b09d52f47",
+            "chunk_index": 1
+          }
+        ],
+        "regulation": [
+          {
+            "source_name": "regulation.pdf",
+            "page": 2,
+            "section": null,
+            "chunk_id": "eca4eb819bdb1105",
+            "chunk_index": 1
+          },
+          {
+            "source_name": "regulation.pdf",
+            "page": 5,
+            "section": null,
+            "chunk_id": "988e6d4d25c5853a",
+            "chunk_index": 0
+          }
+        ]
+      }
+    },
+    {
+      "rule_id": "IND-029-001",
+      "rule_version_key": "2024-05-01",
+      "status": "NeedsReview",
+      "explanation": "The regulation [REG R1] affirms that forms and documents may be made available in languages recognised under the Constitution of India depending on the circumstances. However, there is no explicit mention or evidence in the plan documents [PLAN C1-C5] indicating whether such forms or documents are actually made available in any such languages or under what circumstances, thus compliance with IND-029-001 cannot be confirmed.",
+      "severity": "High",
+      "effective_date": "2024-05-01",
+      "evidence_pointer": {
+        "plan": [
+          {
+            "source_name": "plan.pdf",
+            "page": 17,
+            "section": null,
+            "chunk_id": "a784e76facaf7bdd",
+            "chunk_index": 0
+          },
+          {
+            "source_name": "plan.pdf",
+            "page": 1,
+            "section": null,
+            "chunk_id": "97cb0fe01acfa681",
+            "chunk_index": 1
+          }
+        ],
+        "regulation": [
+          {
+            "source_name": "regulation.pdf",
+            "page": 3,
+            "section": null,
+            "chunk_id": "a29c997bb60368e1",
+            "chunk_index": 0
+          },
+          {
+            "source_name": "regulation.pdf",
+            "page": 7,
+            "section": null,
+            "chunk_id": "b2653fb116fc1ba8",
+            "chunk_index": 0
+          }
+        ]
+      }
+    },
+    {
+      "rule_id": "IND-XXX-001",
+      "rule_version_key": "2024-05-01",
+      "status": "Fail",
+      "explanation": "The plan evidence is for a 'Group Health Insurance Policy,' which is a general insurance product—not a life insurance policy. Thus, it does not clearly state the name of a life insurance plan and its terms and conditions, as required by the regulation for life insurance policies under rule IND-XXX-001. The regulatory evidence specifically refers to life insurance policies and sets requirements not met by the given plan evidence, which is only for general insurance (health insurance) [REG R1], [PLAN C1].",
+      "severity": "High",
+      "effective_date": "2024-05-01",
+      "evidence_pointer": {
+        "plan": [
+          {
+            "source_name": "plan.pdf",
+            "page": 1,
+            "section": null,
+            "chunk_id": "367b9fbf0ff6ab99",
+            "chunk_index": 0
+          },
+          {
+            "source_name": "plan.pdf",
+            "page": 6,
+            "section": null,
+            "chunk_id": "7a0edab9090ae999",
+            "chunk_index": 1
+          }
+        ],
+        "regulation": [
+          {
+            "source_name": "regulation.pdf",
+            "page": 3,
+            "section": null,
+            "chunk_id": "b8b77a0fe2be7101",
+            "chunk_index": 1
+          },
+          {
+            "source_name": "regulation.pdf",
+            "page": 4,
+            "section": null,
+            "chunk_id": "ab177898adae747e",
+            "chunk_index": 1
+          }
+        ]
+      }
+    },
+    {
+      "rule_id": "IND-064-001",
+      "rule_version_key": "2024-05-01",
+      "status": "Pass",
+      "explanation": "The policy document explicitly lists the contingencies excluded from the scope of cover under the section 'WHAT WE EXCLUDE' and provides information about deletion of exclusions in respect of riders, such as for 'Maternity Benefit Cover'. This addresses the requirement for stating exclusions for both the main policy and riders as per regulatory evidence [REG R1].",
+      "severity": "High",
+      "effective_date": "2024-05-01",
+      "evidence_pointer": {
+        "plan": [
+          {
+            "source_name": "plan.pdf",
+            "page": 6,
+            "section": null,
+            "chunk_id": "7a0edab9090ae999",
+            "chunk_index": 1
+          },
+          {
+            "source_name": "plan.pdf",
+            "page": 16,
+            "section": null,
+            "chunk_id": "cc5ef736fc4ee728",
+            "chunk_index": 1
+          }
+        ],
+        "regulation": [
+          {
+            "source_name": "regulation.pdf",
+            "page": 4,
+            "section": null,
+            "chunk_id": "64e2140a949ce65e",
+            "chunk_index": 0
+          },
+          {
+            "source_name": "regulation.pdf",
+            "page": 2,
+            "section": null,
+            "chunk_id": "3decfd14554ce171",
+            "chunk_index": 0
+          }
+        ]
+      }
+    },
+    {
+      "rule_id": "IND-004-001",
+      "rule_version_key": "2024-05-01",
+      "status": "NeedsReview",
+      "explanation": "While regulatory evidence clearly states that the insurer must ensure age is admitted as far as possible before policy issuance [REG R1], none of the provided plan evidence demonstrates that this requirement is implemented or described in the insurer's procedures or policy documentation. The plan evidence does not reference age admission or the related process.",
+      "severity": "High",
+      "effective_date": "2024-05-01",
+      "evidence_pointer": {
+        "plan": [
+          {
+            "source_name": "plan.pdf",
+            "page": 15,
+            "section": null,
+            "chunk_id": "650cf1faba6e0023",
+            "chunk_index": 0
+          },
+          {
+            "source_name": "plan.pdf",
+            "page": 16,
+            "section": null,
+            "chunk_id": "174635b329d98ad8",
+            "chunk_index": 2
+          }
+        ],
+        "regulation": [
+          {
+            "source_name": "regulation.pdf",
+            "page": 4,
+            "section": null,
+            "chunk_id": "ab177898adae747e",
+            "chunk_index": 1
+          },
+          {
+            "source_name": "regulation.pdf",
+            "page": 3,
+            "section": null,
+            "chunk_id": "b8b77a0fe2be7101",
+            "chunk_index": 1
+          }
+        ]
+      }
+    },
+    {
+      "rule_id": "IND-988-001",
+      "rule_version_key": "2024-05-01",
+      "status": "NeedsReview",
+      "explanation": "While the plan outlines detailed claims intimation and submission requirements, timelines for claims processing, and describes the modes of communication for lodging claims, it does not clearly state that the insurer will inform and keep the insured periodically updated on the requirements and procedures for claims. The regulation requires clear and ongoing communication, but evidence of periodic reminders or updates during the policy term was not found.",
+      "severity": "High",
+      "effective_date": "2024-05-01",
+      "evidence_pointer": {
+        "plan": [
+          {
+            "source_name": "plan.pdf",
+            "page": 13,
+            "section": null,
+            "chunk_id": "0e63e49b09d52f47",
+            "chunk_index": 1
+          },
+          {
+            "source_name": "plan.pdf",
+            "page": 12,
+            "section": null,
+            "chunk_id": "30cec801ee1ffe3e",
+            "chunk_index": 1
+          }
+        ],
+        "regulation": [
+          {
+            "source_name": "regulation.pdf",
+            "page": 6,
+            "section": null,
+            "chunk_id": "4fdf4e72b7039598",
+            "chunk_index": 1
+          },
+          {
+            "source_name": "regulation.pdf",
+            "page": 6,
+            "section": null,
+            "chunk_id": "a2ed07310596b5e2",
+            "chunk_index": 0
+          }
+        ]
+      }
+    },
+    {
+      "rule_id": "IND-XXX-001",
+      "rule_version_key": "2024-05-01",
+      "status": "NeedsReview",
+      "explanation": "The regulation clearly states the insurer must initiate and complete any required investigation at the earliest and, in any case, within 6 months from lodging the claim [REG R1]. However, none of the provided plan evidence (C1–C5) details investigation procedures or explicitly commits to this 6-month timeline for investigations, mentioning only more general claims processing timelines and requirements.",
+      "severity": "High",
+      "effective_date": "2024-05-01",
+      "evidence_pointer": {
+        "plan": [
+          {
+            "source_name": "plan.pdf",
+            "page": 13,
+            "section": null,
+            "chunk_id": "0e63e49b09d52f47",
+            "chunk_index": 1
+          },
+          {
+            "source_name": "plan.pdf",
+            "page": 15,
+            "section": null,
+            "chunk_id": "f618c8f6ca77b278",
+            "chunk_index": 1
+          }
+        ],
+        "regulation": [
+          {
+            "source_name": "regulation.pdf",
+            "page": 5,
+            "section": null,
+            "chunk_id": "b29354b5cbcb18af",
+            "chunk_index": 1
+          },
+          {
+            "source_name": "regulation.pdf",
+            "page": 6,
+            "section": null,
+            "chunk_id": "4fdf4e72b7039598",
+            "chunk_index": 1
+          }
+        ]
+      }
+    },
+    {
+      "rule_id": "IND-XXX-001",
+      "rule_version_key": "2024-05-01",
+      "status": "Pass",
+      "explanation": "The plan requires immediate notification of claims and, in any case, within 7 days, satisfying the regulatory requirement to give notice to the insurer at the earliest or within such extended time allowed by the insurer. The regulation mandates 'at the earliest or within such extended time', and the plan's explicit timing aligns with this, with additional provisions for condoning delay where beyond control.",
+      "severity": "High",
+      "effective_date": "2024-05-01",
+      "evidence_pointer": {
+        "plan": [
+          {
+            "source_name": "plan.pdf",
+            "page": 13,
+            "section": null,
+            "chunk_id": "0e63e49b09d52f47",
+            "chunk_index": 1
+          },
+          {
+            "source_name": "plan.pdf",
+            "page": 12,
+            "section": null,
+            "chunk_id": "30cec801ee1ffe3e",
+            "chunk_index": 1
+          }
+        ],
+        "regulation": [
+          {
+            "source_name": "regulation.pdf",
+            "page": 6,
+            "section": null,
+            "chunk_id": "a2ed07310596b5e2",
+            "chunk_index": 0
+          },
+          {
+            "source_name": "regulation.pdf",
+            "page": 5,
+            "section": null,
+            "chunk_id": "988e6d4d25c5853a",
+            "chunk_index": 0
+          }
+        ]
+      }
+    },
+    {
+      "rule_id": "IND-XXX-001",
+      "rule_version_key": "2024-05-01",
+      "status": "NeedsReview",
+      "explanation": "The relevant regulation [REG R1], [REG R2] clearly states the insurer may request an additional report on specific issues within 15 days of the original survey report and that this facility shall not be used more than once per claim. However, the plan documents reviewed ([PLAN C1]-[PLAN C5]) do not explicitly confirm or deny this practice within the insurer's internal claims procedures. Therefore, more information is needed to confirm compliance.",
+      "severity": "High",
+      "effective_date": "2024-05-01",
+      "evidence_pointer": {
+        "plan": [
+          {
+            "source_name": "plan.pdf",
+            "page": 13,
+            "section": null,
+            "chunk_id": "0e63e49b09d52f47",
+            "chunk_index": 1
+          },
+          {
+            "source_name": "plan.pdf",
+            "page": 15,
+            "section": null,
+            "chunk_id": "f618c8f6ca77b278",
+            "chunk_index": 1
+          }
+        ],
+        "regulation": [
+          {
+            "source_name": "regulation.pdf",
+            "page": 6,
+            "section": null,
+            "chunk_id": "4fdf4e72b7039598",
+            "chunk_index": 1
+          },
+          {
+            "source_name": "regulation.pdf",
+            "page": 6,
+            "section": null,
+            "chunk_id": "a2ed07310596b5e2",
+            "chunk_index": 0
+          }
+        ]
+      }
+    },
+    {
+      "rule_id": "IND-265-001",
+      "rule_version_key": "2024-05-01",
+      "status": "Pass",
+      "explanation": "Both the regulatory evidence and the policy documents affirm that the disclosure of all 'material information' regarding a proposal or policy is required of both insurer and insured, and the plan explicitly addresses disclosure, misrepresentation, and the provision of significant policy details. The policy includes provisions outlining the obligation to disclose material facts, references the nomination facility, and provides detailed exclusions and terms, thus complying with IND-265-001. [REG R2], [PLAN C1], [PLAN C2], [PLAN C5]",
+      "severity": "High",
+      "effective_date": "2024-05-01",
+      "evidence_pointer": {
+        "plan": [
+          {
+            "source_name": "plan.pdf",
+            "page": 13,
+            "section": null,
+            "chunk_id": "0e63e49b09d52f47",
+            "chunk_index": 1
+          },
+          {
+            "source_name": "plan.pdf",
+            "page": 17,
+            "section": null,
+            "chunk_id": "a784e76facaf7bdd",
+            "chunk_index": 0
+          }
+        ],
+        "regulation": [
+          {
+            "source_name": "regulation.pdf",
+            "page": 3,
+            "section": null,
+            "chunk_id": "a29c997bb60368e1",
+            "chunk_index": 0
+          },
+          {
+            "source_name": "regulation.pdf",
+            "page": 7,
+            "section": null,
+            "chunk_id": "b2653fb116fc1ba8",
+            "chunk_index": 0
+          }
+        ]
+      }
+    }
+  ],
+  "plan_id": "ai_compliance_rag\\data\\plans\\plan3.json"
+}

@@ -1,0 +1,49 @@
+[
+  {
+    "issue_id": "c819ffb1-5e96-492f-a96e-7df91c5ab0d4",
+    "run_id": "9ab5953e-1bec-421c-b2f3-bcf397e677db",
+    "plan_ref": null,
+    "rule_id": "IND-XXX-001",
+    "rule_version_key": "2024-05-01",
+    "status": "Open",
+    "severity": "High",
+    "owner": "yourname",
+    "created_at": "2026-03-02T19:46:15.472813Z",
+    "updated_at": "2026-03-02T19:46:15.472813Z",
+    "evidence_pointer": {
+      "plan": [
+        {
+          "source_name": "plan.pdf",
+          "page": 6,
+          "section": null,
+          "chunk_id": "7a0edab9090ae999",
+          "chunk_index": 1
+        },
+        {
+          "source_name": "plan.pdf",
+          "page": 1,
+          "section": null,
+          "chunk_id": "367b9fbf0ff6ab99",
+          "chunk_index": 0
+        }
+      ],
+      "regulation": [
+        {
+          "source_name": "regulation.pdf",
+          "page": 3,
+          "section": null,
+          "chunk_id": "b8b77a0fe2be7101",
+          "chunk_index": 1
+        },
+        {
+          "source_name": "regulation.pdf",
+          "page": 4,
+          "section": null,
+          "chunk_id": "ab177898adae747e",
+          "chunk_index": 1
+        }
+      ]
+    },
+    "explanation": "The requirement per [REG R1] and [REG R3] is that the life insurance policy must clearly state the name of the plan governing the policy and its terms and conditions. In all the provided plan evidence [PLAN C2], [PLAN C1], [PLAN C3], [PLAN C4], [PLAN C5], the policy is repeatedly referred to as a 'Group Health Insurance Policy' but does not specify a distinct plan name governing the policy as required. While detailed terms and conditions are present, the explicit name of the plan governing the policy is missing."
+  }
+]

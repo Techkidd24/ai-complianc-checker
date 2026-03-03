@@ -1,0 +1,13 @@
+name = "ai-compliance-rag"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+  "openai>=1.55.0",
+  "pydantic>=2.8.2",
+  "python-dotenv>=1.0.1",
+  "pypdf>=5.1.0",
+  "numpy>=2.0.0",
+  "sentence-transformers>=2.6.1",
+]
+
+[tool.uvicorn]
