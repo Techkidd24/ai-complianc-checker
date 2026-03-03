@@ -9,3 +9,7 @@ pydantic
 pydantic-settings
 python-dotenv
 email-validator
+pgvector
+python-multipart
+# Install the RAG engine from the local folder
+-e ../ai_compliance_rag
